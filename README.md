@@ -32,6 +32,7 @@ Automatic music transcription. Turn audio into MIDI. These tools have different 
 
 - [Basic Pitch](https://basicpitch.spotify.com/) - Free, open-source transcription from Spotify, with pitch-bend detection and a browser demo. Designed for recordings of a single instrument, including polyphonic playing.
 - [MidifyAI](https://midifyai.com/) - Paid web service for multitrack transcription across 27 instrument categories, including drums and vocals, with note velocities. Offers a free transcription preview before purchasing the MIDI download. Maintainer's project; see [disclosure](#disclosure).
+- [MP3 to MIDI](https://mp3-midi.com/) - Transcribe audio locally with Basic Pitch and edit notes in the browser before MIDI export. Free without an account, up to 50 MB per file.
 - [MuScriptor](https://muscriptor.kyutai.org/) - Free, open-source web transcription from Kyutai and Mirelo. Converts recordings into MIDI, sheet music PDFs, and guitar tabs.
 - [YourMT3+](https://huggingface.co/spaces/mimbres/YourMT3) - Free Hugging Face demo of a research model for multitrack music transcription. Hosted GPU availability can affect access.
 
